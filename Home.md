@@ -1,4 +1,4 @@
-# Welcome to the Battle Gaming ebook Wiki
+# Welcome to the Battle Gaming eBook Wiki
 
 David W. Graham, Author
 
@@ -20,7 +20,18 @@ What you cannot do with your eBook:
 * Alter the content of the eBook and distribute it under the same title and copyright.
 * Use any sections that are marked as Product Identity under the Open Game License v. 1.0a
 
+##Downloading the eBook Sources
+
+Follow instructions provided by GitHub: https://help.github.com/articles/cloning-a-repository
+
 ##Compiling Your Own Copy of the eBooks
 
 The eBooks are built in EPUB format. They cannot be directly packaged as they have shared content files. In order to get the share content properly distributed and packaged you must run one of the build scripts.
+
+### On Windows OS
+I have only tested this on Windows 10, so I am not sure if my scripts will work correctly on other versions.  Let me know if you have any problems.
+* Using Windows Explorer, navigate in to the battle-gaming directory.  
+* Double click on the build.ps1 to launch Windows PowerShell and run the build PowerShell script to compile the eBooks.
+
+The resulting eBooks will be found in a new directory named "publish".
 
