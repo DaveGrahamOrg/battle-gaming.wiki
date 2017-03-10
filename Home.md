@@ -10,12 +10,12 @@ First off I want to say that just because this material is open sourced does not
 
 If you want to compile your own copy of any of these eBooks feel free to do so. Instructions on how it is done can be found further down on this page. 
 
-What you can do with your eBook:
+**What you can do with your eBook:**
 * Compile it from source.
 * Share the compiled copy with friends.
 * Use sections that are marked Open Game Content under the Open Game License v. 1.0a in other publications as long as you publish the information under the Open Game License v. 1.0a.
 
-What you cannot do with your eBook:
+**What you cannot do with your eBook:**
 * Sell any eBook found in this GitHub repository. David W. Graham reserve the right to sell any and all material.
 * Alter the content of the eBook and distribute it under the same title and copyright.
 * Use any sections that are marked as Product Identity under the Open Game License v. 1.0a
