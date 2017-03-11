@@ -13,10 +13,11 @@ If you want to compile your own copy of any of these eBooks feel free to do so. 
 **What you can do with your eBook:**
 * Compile it from source.
 * Share the compiled copy with friends.
-* Use sections that are marked Open Game Content under the Open Game License v. 1.0a in other publications as long as you publish the information under the Open Game License v. 1.0a.
+* Create a derived content (see below)
+* Print hard copies and sell them locally at a profit to cover your time and publication expense.
 
 **What you cannot do with your eBook:**
-* Sell any eBook found in this GitHub repository. David W. Graham reserve the right to sell any and all material.
+* Directly compete for profits through the sales of any eBooks found in this repository.
 * Alter the content of the eBook and distribute it under the same title and copyright.
 * Use any sections that are marked as Product Identity under the Open Game License v. 1.0a
 
@@ -34,4 +35,10 @@ I have only tested this on Windows 10, so I am not sure if my scripts will work 
 * Double click on the build.ps1 to launch Windows PowerShell and run the build PowerShell script to compile the eBooks.
 
 The resulting eBooks will be found in a new directory named "publish".
+
+### On Mac OS or Linux
+I have the build running on Linux but have never tested it on Mac OS (but I think it should work).
+* Launch a shell terminal
+* Use cd to change the directory of the shell terminal to the battle-gaming directory you downloaded.
+* Run the build.sh script
 
