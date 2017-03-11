@@ -42,3 +42,6 @@ I have the build running on Linux but have never tested it on Mac OS (but I thin
 * Use cd to change the directory of the shell terminal to the battle-gaming directory you downloaded.
 * Run the build.sh script
 
+# Contributing to the eBooks
+Everyone is welcome to submit suggested changes to any of the eBooks found in this repository. All kinds of suggested content is welcome from simple typo fixing to entire new eBook sections.
+
